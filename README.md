@@ -1,5 +1,5 @@
-- 👋 Hi, I’m @360Bits, im a Sys-Admin with Experience in project Management
+- 👋 Hi, I’m @360Bits, im a Sys-Admin with Experience in Project Management
 - 👀 I’m interested in Web & App Development and Server Administration
-- 🌱 I’m currently learning HTML, CSS, JS, React, Python. I plan to learn Node.JS and working with Librarys later.
+- 🌱 I’m using HTML, CSS, JS, and i am learning Rust and Python. 
 - 💞️ I’m looking to collaborate on exciting and interesting Projects of any Kind
 - 📫 How to reach me: Write me a Direct Message here.
